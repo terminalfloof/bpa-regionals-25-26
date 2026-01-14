@@ -1,0 +1,84 @@
+body{
+    background-color: #FFC0CB;
+}
+
+div{
+    background-color: #FFF;
+    color:#333;
+    width: 1000px;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 12pt;
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 5px;
+}
+
+h1{
+    font-family: Verdana, sans-serif;
+    font-size: 24pt;
+    color:#FF69B4;
+    font-weight: normal;
+    text-align: center;
+    background-color: #FFF;
+}
+
+h2{
+    font-family: Arial, sans-serif;
+    font-size: 14pt;
+    color: #FF1493;
+    font-weight: normal;
+    text-align: center;
+    background-color: #FFF;
+}
+
+#cp1{
+    width: 210px;
+    height: 210px;
+    float: left;
+    margin: 0 0 0 15px;
+}
+
+#cp2{
+    width: 210px;
+    height: 210px;
+    float: right;
+    margin: 0 0 0 15px;
+}
+
+hr{
+    height: 12px;
+    background-color: #FF69B4;
+}
+
+.request{
+    text-decoration: none;
+    color:#090
+}
+
+a{
+    text-decoration: underline;
+    color:#333;
+    padding-top:20px;
+}
+
+ol{
+    display: inline-block;
+    justify-content: space-around;
+}
+
+.service{
+    text-align: center;
+}
+
+.about{
+    display: inline-block;
+    justify-content: center;
+    width: 450px;
+}
+
+.liserve{
+    display: inline-block;
+    width: auto;
+}
